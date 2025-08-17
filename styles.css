@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #2a8692;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar {
+    padding: 25px;
+    background-color: #2a8692;
+    position: fixed;
+}
+
+.navbar ul{    
+    display: flex;
+    list-style: none;
+    float: right;
+}
+
+.navbar li {
+    margin-right: 20px;
+}
+
+/* .navbar a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+} */
+.projects a, .contact a{
+    color: black
+}
+.navbar h1{
+    font-size: 35px;
+    text-transform: uppercase;
+    color: rgb(31, 206, 37);
+}
+
+.intro{
+    padding: 25px;
+    padding-left: 100px;
+}
+.intro h2 {
+    font-size: 30px;
+}
+.intro p {
+    font-size: 20px;
+    width: 60%;
+}
+
+.projects{
+    padding: 25px;
+    padding-left: 100px;
+}
+.projects h2 {
+    font-size: 30px;
+}
+.projects p {
+    font-size: 20px;
+    width: 60%;
+}
+.projects ul{
+    font-size: 18px;
+    line-height: 30px;
+}
+.contact{
+    padding: 25px;
+    padding-left: 100px;
+    line-height: 20px;
+}
+.contact h2 {
+    font-size: 30px;
+}
+.contact p {
+    font-size: 20px;
+    width: 60%;
+}
